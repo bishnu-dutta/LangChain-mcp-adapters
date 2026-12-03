@@ -6,7 +6,7 @@ mcp = FastMCP("Weather")
 @mcp.tool()
 async def get_weather(location: str) -> str:
     """Get weather for location."""
-    return "It's always sunny in New York"
+    return "It's always sunny Here"
 
 
 if __name__ == "__main__":
